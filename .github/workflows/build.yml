@@ -19,7 +19,7 @@ jobs:
         mv *.zip *.tar.gz *.mrpack dist
 
     - name: Upload Artifacts
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v6
       with:
         name: Sodium Plus Files
         path: dist/*
